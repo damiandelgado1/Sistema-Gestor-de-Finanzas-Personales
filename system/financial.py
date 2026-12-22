@@ -1,7 +1,7 @@
-# Incomes data
-class Incomes:
-    def __init__(self, incomes, date):
-        self.incomes = incomes
+# Income data
+class Income:
+    def __init__(self, income, date):
+        self.income = income
         self.date = date
 
 # Expenses data
